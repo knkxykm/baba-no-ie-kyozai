@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #120d0a; color: #fff7e8;
+  font-family: "Hiragino Maru Gothic ProN", "BIZ UDPGothic", "Yu Gothic UI", "Noto Sans JP", sans-serif; }
+#app canvas { display: block; width: 100vw; height: 100vh; }
+[hidden] { display: none !important; }
+#hud { position: fixed; inset: 0; pointer-events: none; text-shadow: 0 1px 4px #000a; }
+#clock { position: absolute; top: 18px; left: 24px; font-size: 34px; }
+#sleep { position: absolute; top: 66px; left: 24px; font-size: 14px; display: flex; gap: 10px; align-items: center; }
+#sleep div { width: 150px; height: 9px; border-radius: 9px; background: #0007; overflow: hidden; }
+#sleep div i { display: block; height: 100%; width: 0; background: #9fb8ff; }
+#list { position: absolute; top: 88px; left: 24px; margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.8; opacity: .6; }
+#list .on { opacity: 1; color: #ffd98a; }
+#stars { position: absolute; top: 18px; right: 24px; font-size: 26px; letter-spacing: 4px; }
+#stars i { font-style: normal; opacity: .22; } #stars i.on { opacity: 1; color: #ffcf5c; }
+#prompt { position: absolute; left: 50%; bottom: 92px; transform: translateX(-50%); padding: 8px 16px; border-radius: 99px; background: #0009; display: flex; gap: 10px; align-items: center; overflow: hidden; }
+#prompt b { background: #fff7e8; color: #221812; border-radius: 6px; padding: 2px 9px; }
+#prompt i { position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #ffcf5c; }
+#toast { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); opacity: 0; transition: opacity .3s; font-size: 18px; white-space: nowrap; }
+#toast.on { opacity: 1; }
+#fade { position: fixed; inset: 0; background: #0b0808; opacity: 0; pointer-events: none; }
+.card { position: fixed; inset: 0; display: grid; place-items: center; text-align: center; background: #120d0a8c; }
+.card h1 { font-size: 46px; font-weight: 500; margin: 0 0 12px; } .card .how { font-size: 14px; opacity: .8; }
+.card button { font: inherit; font-size: 20px; padding: 12px 30px; border-radius: 99px; border: 0; background: #ffcf5c; color: #221812; cursor: pointer; }

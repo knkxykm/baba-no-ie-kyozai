@@ -1,0 +1,35 @@
+見本のゲーム「夜ふかしの部屋」の利用条件（MIT License）
+
+やさしい説明
+・誰でも、無料で、使う、直す、配る、売る、ができます。仕事に使ってもかまいません。
+・直した物や、これをもとに作ったゲームを配る時は、このファイルを一緒に入れてください。
+  （npm run build で書き出すと、自動で一緒に入ります）
+・使って困ったことが起きても、作者は責任を負えません。
+・主人公のVRM 2つ（models/hero.vrm、models/hero-ao.vrm）は、それぞれのファイルの中に書いた条件に従います。
+・部品（three.js、@pixiv/three-vrm など）には、それぞれの条件があります。書き出すと LICENSES.md に集まります。
+
+ここから下が、正式な条件です。上の説明と違う所があれば、下の文が優先します。
+
+----------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 雪女（雪の真宵家）
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
